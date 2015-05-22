@@ -1,6 +1,6 @@
 # The MEKON-HOBO Project #
 
-This project provides Java frameworks for building **ontology-driven applications**.
+This project provides Java-based software frameworks for building **ontology-driven applications**.
 
 The project includes the following frameworks, with the latter being an extension of the former:
 
