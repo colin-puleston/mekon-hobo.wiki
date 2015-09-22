@@ -46,14 +46,14 @@ The HOBO Model Explorer is a very thin layer, which loads a specified **HOBO mod
 
 # Current Usage #
 
-The HOBO framework provides the basis for an OWL-driven clinical data-entry application currently being developed as a collaboration between the University of Manchester and a large industrial partner.
+The MEKON and HOBO frameworks provide the basis for an OWL-driven clinical data-entry application currently being developed as a collaboration between the University of Manchester and a large industrial partner.
 
 
 ---
 
 # Documentation #
 
-The following documentation exists for the mekon project:
+The following documentation exists for the mekon-hobo project:
 
   * [MEKON](MEKON.md), [MEKON-OWL](MEKONOWL.md) and [HOBO](HOBO.md) overview wiki pages
   * [MEKON/HOBO Introductory Tutorial](IntroductoryTutorial.md)
