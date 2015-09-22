@@ -4,7 +4,7 @@ The MEKON/HOBO source code is divided up by sub-project, with each sub-project b
 
   * **mekon**
   * **mekon-owl**
-  * **mekon-gui** /*
+  * **mekon-gui** (*)
   * **hobo**
   * **hobo-gui**
 
