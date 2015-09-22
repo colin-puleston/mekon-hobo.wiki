@@ -4,7 +4,7 @@ All [MEKON](MEKON.md), [MEKON-OWL](MEKONOWL.md) and [HOBO](HOBO.md) API code com
 
 ## Javadoc Generation Folder ##
 
-The top-level folder in the Mekon project SVN contains a javadoc generation folder, "javadoc". This folder contains scripts for building:
+The top-level folder in the Mekon-Hobo project SVN contains a javadoc generation folder, "javadoc". This folder contains scripts for building:
 
   * **MEKON javadoc:** Javadoc for MEKON and MEKON-OWL
   * **HOBO javadoc:** Javadoc for HOBO, MEKON and MEKON-OWL
