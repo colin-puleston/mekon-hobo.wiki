@@ -53,7 +53,7 @@ The MEKON and HOBO frameworks provide the basis for an OWL-driven clinical data-
 
 # Documentation #
 
-The following documentation exists for the mekon-hobo project:
+The following documentation exists for the Mekon-Hobo project:
 
   * [MEKON](MEKON.md), [MEKON-OWL](MEKONOWL.md) and [HOBO](HOBO.md) overview wiki pages
   * [MEKON/HOBO Introductory Tutorial](IntroductoryTutorial.md)
