@@ -16,8 +16,8 @@ It also includes the following plug-ins for MEKON (and hence also for HOBO):
 
 Plus the following GUI-based tools for MEKON/HOBO model developers:
 
-  * **MEKON Model Explorer:**
-  * **HOBO Model Explorer:**
+  * **MEKON Model Explorer**
+  * **HOBO Model Explorer**
 
 The software has been developed by **Colin Puleston** at the School of Computer Science in the **University of Manchester**.
 
