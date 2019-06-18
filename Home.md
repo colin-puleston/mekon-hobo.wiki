@@ -9,8 +9,11 @@ The project includes the following frameworks, with the latter being an extensio
 
 It also includes the following add-ons:
 
-  * **MEKON-OWL:** Collection of OWL-based plug-ins for MEKON (and hence also for HOBO)
   * **MEKON/HOBO Model Explorer:** GUI-based tool for developers of MEKON and HOBO models
+  * **MEKON-OWL:** Collection of OWL-based plug-ins for MEKON
+  * **MEKON-JENA:** Jena/RDF-based instance storage/querying plug-in for MEKON
+  * **MEKON-STARDOG:** Stardog/RDF-based instance storage/querying plug-in for MEKON
+  * **MEKON-BASEX:** BaseX graph-DB-based instance storage/querying plug-in for MEKON
 
 The software has been developed by **Colin Puleston** at the School of Computer Science in the **University of Manchester**.
 
