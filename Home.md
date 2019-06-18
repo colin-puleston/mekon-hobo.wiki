@@ -32,10 +32,6 @@ The MEKON/HOBO software is divided into the following individual sub-projects:
 
 MEKON is a framework for the creation of ontology-driven applications, within which a set of **external knowledge sources (EKS)**, typically ontologies of some kind, together with associated **reasoning mechanisms**, are accessed via a generic in-memory **frames model (FM)**, and automatically mutating instantiations of that model. See [MEKON](MEKON.md) for details.
 
-## MEKON Model Explorer ##
-
-The MEKON Model Explorer GUI enables model developers to **browse MEKON FMs**, and to **explore the dynamic behaviour** of specific instantiations of those FMs.
-
 ## MEKON-OWL ##
 
 MEKON-OWL provides **OWL-specific plug-ins** for MEKON (and hence for HOBO) enabling sections of the FM to be derived from **OWL ontologies**, and model-instantiations to be updated via **Description Logic (DL)** based reasoning. See [MEKON-OWL](MEKONOWL.md) for details. Also provides OWL/DL-based instance storage/querying plug-ins. 
@@ -43,6 +39,10 @@ MEKON-OWL provides **OWL-specific plug-ins** for MEKON (and hence for HOBO) enab
 ## MEKON-JENA, MEKON-STARDOG, MEKON-BASEX ##
 
 Sub-projects providing instance storage/querying plug-ins for MEKON, based on the respective technologies.
+
+## MEKON Model Explorer ##
+
+The MEKON Model Explorer GUI enables model developers to **browse MEKON FMs**, and to **explore the dynamic behaviour** of specific instantiations of those FMs.
 
 ## HOBO ##
 
