@@ -11,7 +11,7 @@ The MEKON/HOBO source code is divided up by sub-project, with each sub-project b
   * **hobo**
   * **hobo-gui**
 
-(*Note*: The *"mekon/hobo-gui"* sub-projects contain the *Model Explorer* code)
+(**Note:** The *mekon/hobo-gui* sub-projects contain the *Model Explorer* code)
 
 Each top-level sub-project folder is split into:
 
