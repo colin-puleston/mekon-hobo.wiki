@@ -28,28 +28,25 @@ The MEKON/HOBO software is divided into the following individual sub-projects:
 
 MEKON is a framework for the creation of ontology-driven applications, within which a set of **external knowledge sources (EKS)**, typically ontologies of some kind, together with associated **reasoning mechanisms**, are accessed via a generic in-memory **frames model (FM)**, and automatically mutating instantiations of that model. See [MEKON](MEKON.md) for details.
 
-## MEKON-OWL ##
-
-MEKON-OWL provides **OWL-specific plug-ins** for MEKON (and hence for HOBO) enabling sections of the FM to be derived from **OWL ontologies**, and model-instantiations to be updated via **Description Logic (DL)** based reasoning. See [MEKON-OWL](MEKONOWL.md) for details.
-
 ## MEKON Model Explorer ##
 
 The MEKON Model Explorer GUI enables model developers to **browse MEKON FMs**, and to **explore the dynamic behaviour** of specific instantiations of those FMs.
 
+## MEKON-OWL ##
+
+MEKON-OWL provides **OWL-specific plug-ins** for MEKON (and hence for HOBO) enabling sections of the FM to be derived from **OWL ontologies**, and model-instantiations to be updated via **Description Logic (DL)** based reasoning. See [MEKON-OWL](MEKONOWL.md) for details. Also provides OWL/DL-based instance storage/querying plug-ins. 
+
+## MEKON-JENA, MEKON-STARDOG, MEKON-BASEX ##
+
+Sub-projects providing the instance storage/querying plug-ins for MEKON, based on the respective technologies.
+
 ## HOBO ##
 
-HOBO is an extension of MEKON that enables the creation of **hybrid models**, wherein entities from a domain specific Java **object model (OM)** are bound to corresponding entities from a MEKON **frames model (FM)**, enabling seamless integration between the OM and a set of **external knowledge sources (EKS)**, with updates to the model-instantiations being determined via both external **reasoning mechanisms** and internal **procedural processing** provided by the OM. See [HOBO](HOBO.md) for details.
+HOBO is an extension of MEKON that enables the creation of **hybrid models**, wherein entities from a domain-specific Java **object model (OM)** are bound to corresponding entities from a MEKON **frames model (FM)**, enabling seamless integration between the OM and a set of **external knowledge sources (EKS)**, with updates to the model-instantiations being determined via both external **reasoning mechanisms** and internal **procedural processing** provided by the OM. See [HOBO](HOBO.md) for details.
 
 ## HOBO Model Explorer ##
 
 The HOBO Model Explorer is a very thin layer, which loads a specified **HOBO model** and invokes the MEKON Model Explorer for the resulting **frames model (FM)**. This enables the full exploration of both the composition and the dynamic behaviour of the **hybrid model**, both of which, whatever the original source, are fully manifested via the FM.
-
-
----
-
-# Current Usage #
-
-The MEKON and HOBO frameworks provide the basis for an OWL-driven clinical data-entry application currently being developed as a collaboration between the University of Manchester and a large industrial partner.
 
 
 ---
