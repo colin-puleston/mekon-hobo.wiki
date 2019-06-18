@@ -7,13 +7,17 @@ The project includes the following frameworks, with the latter being an extensio
   * **MEKON:** <b>M</b>odels <b>E</b>mbodying <b>K</b>nowledge from <b>ON</b>tologies
   * **HOBO:** <b>H</b>ybrid models integrating <b>OB</b>jects and <b>O</b>ntologies
 
-It also includes the following add-ons:
+It also includes the following plug-ins for MEKON (and hence also for HOBO):
 
-  * **MEKON/HOBO Model Explorer:** GUI-based tool for developers of MEKON and HOBO models
   * **MEKON-OWL:** Collection of OWL-based plug-ins for MEKON
   * **MEKON-JENA:** Jena/RDF-based instance storage/querying plug-in for MEKON
   * **MEKON-STARDOG:** Stardog/RDF-based instance storage/querying plug-in for MEKON
   * **MEKON-BASEX:** BaseX graph-DB-based instance storage/querying plug-in for MEKON
+
+Plus the following GUI-based tools for MEKON/HOBO model developers:
+
+  * **MEKON Model Explorer:**
+  * **HOBO Model Explorer:**
 
 The software has been developed by **Colin Puleston** at the School of Computer Science in the **University of Manchester**.
 
@@ -46,7 +50,7 @@ HOBO is an extension of MEKON that enables the creation of **hybrid models**, wh
 
 ## HOBO Model Explorer ##
 
-The HOBO Model Explorer is a very thin layer, which loads a specified **HOBO model** and invokes the MEKON Model Explorer for the resulting **frames model (FM)**. This enables the full exploration of both the composition and the dynamic behaviour of the **hybrid model**, both of which, whatever the original source, are fully manifested via the FM.
+The HOBO Model Explorer is a very thin layer that loads a specified **HOBO model** and invokes the MEKON Model Explorer for the resulting **frames model (FM)**. This enables the full exploration of both the composition and the dynamic behaviour of the **hybrid model**, both of which are fully manifested via the FM, whatever the original source.
 
 
 ---
