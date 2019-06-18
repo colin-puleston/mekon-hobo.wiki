@@ -42,7 +42,7 @@ MEKON-OWL provides **OWL-specific plug-ins** for MEKON (and hence for HOBO) enab
 
 ## MEKON-JENA, MEKON-STARDOG, MEKON-BASEX ##
 
-Sub-projects providing the instance storage/querying plug-ins for MEKON, based on the respective technologies.
+Sub-projects providing instance storage/querying plug-ins for MEKON, based on the respective technologies.
 
 ## HOBO ##
 
