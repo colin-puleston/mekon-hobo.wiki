@@ -14,7 +14,7 @@ It also includes the following plug-ins for MEKON (and hence also for HOBO):
   * **MEKON-STARDOG:** Stardog/RDF-based instance storage/querying plug-in for MEKON
   * **MEKON-BASEX:** BaseX graph-DB-based instance storage/querying plug-in for MEKON
 
-Plus the following GUI-based font-end tools for MEKON/HOBO end-users and model developers:
+Plus the following GUI-based front-end tools for MEKON/HOBO end-users and model developers:
 
   * **MEKON App**
   * **HOBO App**
