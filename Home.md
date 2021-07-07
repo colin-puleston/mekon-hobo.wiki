@@ -14,8 +14,10 @@ It also includes the following plug-ins for MEKON (and hence also for HOBO):
   * **MEKON-STARDOG:** Stardog/RDF-based instance storage/querying plug-in for MEKON
   * **MEKON-BASEX:** BaseX graph-DB-based instance storage/querying plug-in for MEKON
 
-Plus the following GUI-based tools for MEKON/HOBO model developers:
+Plus the following GUI-based font-end tools for MEKON/HOBO end-users and model developers:
 
+  * **MEKON App**
+  * **HOBO App**
   * **MEKON Model Explorer**
   * **HOBO Model Explorer**
 
@@ -40,17 +42,17 @@ MEKON-OWL provides **OWL-specific plug-ins** for MEKON (and hence for HOBO) enab
 
 Sub-projects providing instance storage/querying plug-ins for MEKON, based on the respective technologies.
 
-## MEKON Model Explorer ##
+## MEKON User ##
 
-The MEKON Model Explorer GUI enables model developers to **browse MEKON FMs**, and to **explore the dynamic behaviour** of specific instantiations of those FMs.
+GUI-based front-end tools driven by instances of the MEKON FM. **MEKON App** is a generic FM-driven application aimed at end-users. **MEKON Model Explorer** enables model developers to **browse MEKON FMs**, and to **explore the dynamic behaviour** of specific instantiations of those FMs.
 
 ## HOBO ##
 
 HOBO is an extension of MEKON that enables the creation of **hybrid models**, wherein entities from a domain-specific Java **object model (OM)** are bound to corresponding entities from a MEKON **frames model (FM)**, enabling seamless integration between the OM and a set of **external knowledge sources (EKS)**, with updates to the model-instantiations being determined via both external **reasoning mechanisms** and internal **procedural processing** provided by the OM. See [HOBO](HOBO.md) for details.
 
-## HOBO Model Explorer ##
+## HOBO User ##
 
-The HOBO Model Explorer is a very thin layer that loads a specified **HOBO model** and invokes the MEKON Model Explorer for the resulting **frames model (FM)**. This enables the full exploration of both the composition and the dynamic behaviour of the **hybrid model**, both of which are fully manifested via the FM, whatever the original source.
+**HOBO App** and **HOBO Model Explorer** are simple extensions of the respective MEKON front-end tools. Each provides specific mechanisms for the loading of a **hybrid HOBO model**, whose FM component is then used to drive the relevant MEKON based tool. This enables the full exercise of both the structure and dynamic behaviour of the hybrid model, each of which, whatever the original source, are fully manifested via the FM.
 
 
 ---
@@ -61,7 +63,7 @@ The following documentation exists for the Mekon-Hobo project:
 
   * [MEKON](MEKON.md), [MEKON-OWL](MEKONOWL.md) and [HOBO](HOBO.md) overview wiki pages
   * [MEKON/HOBO Introductory Tutorial](IntroductoryTutorial.md)
-  * [Publications](Publications.md) on HOBO and hybrid modelling
+  * [Publications](Publications.md) on MEKON, HOBO and hybrid modelling
   * [Javadoc](Javadoc.md) for MEKON, MEKON-OWL and HOBO
 
 
